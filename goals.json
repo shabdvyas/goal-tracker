@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Read 12 books",
+    "target": 12.0,
+    "current": 5.0,
+    "unit": "books",
+    "created": "2026-12-07",
+    "achieved": false
+  },
+  {
+    "id": 2,
+    "title": "Build 100 GitHub projects",
+    "target": 100.0,
+    "current": 76.0,
+    "unit": "projects",
+    "created": "2026-12-07",
+    "achieved": false
+  },
+  {
+    "id": 3,
+    "title": "Run 50 km this month",
+    "target": 50.0,
+    "current": 12.0,
+    "unit": "km",
+    "created": "2026-12-07",
+    "achieved": false
+  }
+]
